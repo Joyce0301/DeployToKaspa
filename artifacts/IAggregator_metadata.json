@@ -1,0 +1,98 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "bytes32",
+						"name": "requestId",
+						"type": "bytes32"
+					},
+					{
+						"internalType": "bytes",
+						"name": "dataSpec",
+						"type": "bytes"
+					},
+					{
+						"internalType": "uint16",
+						"name": "minCommit",
+						"type": "uint16"
+					},
+					{
+						"internalType": "uint64",
+						"name": "commitDeadline",
+						"type": "uint64"
+					},
+					{
+						"internalType": "uint64",
+						"name": "revealDeadline",
+						"type": "uint64"
+					}
+				],
+				"name": "createRequest",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "bytes32",
+						"name": "requestId",
+						"type": "bytes32"
+					}
+				],
+				"name": "getRequestStatus",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ChainlinkCoordinator.sol": "IAggregator"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ChainlinkCoordinator.sol": {
+			"keccak256": "0x5d0cbd718a4738facd8359c8518586f3aeeebcd5df361627e18a28f53cb69193",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5761cdb02a0e4d8be2cdce7a0c3c4a48d4016aa5dc717437d01cb36100073ebf",
+				"dweb:/ipfs/QmTyVoXmQdBUeFag8utLLvXvpeAdQ2YLUnNQYfd6xpWfEt"
+			]
+		}
+	},
+	"version": 1
+}

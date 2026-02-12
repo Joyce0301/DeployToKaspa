@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "bytes32",
+						"name": "requestId",
+						"type": "bytes32"
+					},
+					{
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					}
+				],
+				"name": "reportFinal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"CommitRevealAggregator.sol": "ICoordinator"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"CommitRevealAggregator.sol": {
+			"keccak256": "0x02728590e1835765dd1ecab45823ef9924358ed6ed14b2f235a6e67327c260f7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7b2bc36999499d6cc452cf5438f6fa5441fb44898f23e03131a6c9177378703a",
+				"dweb:/ipfs/QmbUJFMrg6UQsjrgjdNPVhJSkHtAkoT1HuPwpmCV3Tmdji"
+			]
+		}
+	},
+	"version": 1
+}
